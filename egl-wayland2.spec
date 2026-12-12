@@ -11,7 +11,7 @@
 %endif
 
 Name:		egl-wayland2
-Version:	1.0.2
+Version:	1.0.3
 Release:	1
 Group:		System/Libraries
 Summary:	Wayland EGL External Platform library for nvidia GPUs
